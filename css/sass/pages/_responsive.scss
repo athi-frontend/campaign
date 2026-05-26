@@ -1,0 +1,506 @@
+/* Start Mobile styles */
+@include breakpoint(mobile) {
+  #div_id_slotMain.active_2 {
+    display: var(--flex);
+    flex-flow: var(--column);
+  }
+  .active_2 .child_1 {
+    order: 2;
+  }
+  #div_id_contentBox_3 {
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+  #sec_id_isi .div_cls_isi_3 .p_cls_isi {
+    padding-right: 20px;
+    padding-top: 10px;
+  }
+  #sec_id_isi.fixedcollapsed .div_cls_isi_3 .p_cls_isi {
+    padding-top: 20px !important;
+  }
+  #div_id_contentBox_5 {
+    background: var(--transparent);
+  }
+  .hero_active .div_cls_heroExpand .div_cls_video_bg {
+    box-shadow: 0px 8px 6px -6px color(dark-400);
+    max-height: 1100px;
+  }
+  #div_id_video_4 {
+    padding: 23px 14px 24px 23px;
+  }
+
+  #div_id_slotMain > div {
+    display: block;
+    border-radius: 2px !important;
+  }
+  // #sec_id_isiContent.fixedPosition .div_cls_contentBox .div_cls_isi .div_cls_isi_3 {
+  //   padding-top: 23px;
+  // }
+  #hdg_id_isi_6 {
+    padding-top: 12px;
+  }
+  .div_cls_isi_7,
+  .p_cls_isi_14,
+  .hdg_cls_isi_15,
+  .li_cls_isi_11,
+  .p_cls_isi_16,
+  .p_cls_isi_17,
+  .p_cls_isi_18,
+  .p_cls_isi_19,
+  .p_cls_isi_20,
+  .p_cls_isi_21,
+  .div_cls_isi_21 {
+    padding-right: 15px;
+  }
+  .sec_cls_footerBottom .div_cls_footer_2 .div_cls_footer_5 {
+    justify-content: var(--center);
+    padding-top: 19px;
+  }
+
+  .div_cls_isi_10 {
+    padding-right: 10px;
+  }
+  .p_cls_isi_12 {
+    padding-right: 13px;
+  }
+  .li_cls_isi_10 {
+    padding-right: 28px;
+  }
+  .div_cls_isi_5 {
+    padding: 5px 8px 0px 10px;
+    ul {
+      padding-right: 32px;
+    }
+  }
+  .hdg_cls_kolContent {
+    font-size: 24px;
+    line-height: 28px;
+    padding: 0;
+  }
+  .mobile-video {
+    display: var(--block);
+  }
+  .desktop-video,
+  .div_cls_slotMain.active_1 .img_cls_video_1 {
+    display: var(--none);
+  }
+
+  #div_id_contentBox {
+    width: var(--auto);
+    padding: 0 20px;
+    ul {
+      padding-left: 0;
+      justify-content: center;
+      display: flex;
+      flex-wrap: wrap;
+      li {
+        padding-left:15px;
+      }
+      li a {
+        padding-left: 0;
+      }
+    }
+  }
+  .sec_cls_header_2 {
+    .div_cls_contentBox {
+      display: var(--flex);
+      justify-content: var(--center);
+      flex-direction: var(--column);
+      align-items: var(--center);
+      padding: 12px 0 11px 0 !important;
+      .p_cls_header_2 {
+        padding-top: 5px;
+      }
+    }
+  }
+  .div_cls_header {
+    display: display(d-block);
+    text-align: align(a-center);
+    p {
+      padding-top: 4px;
+    }
+  }
+  .sec_cls_slot_1 {
+    position: position(p-relative);
+    .div_cls_slot_1 {
+      background-position: 13px -66px;
+      background-size: 93% 38%;
+      padding-bottom: 21px;
+    }
+    .div_cls_hero {
+      padding-top: 29px;
+    }
+    .entry_experience {
+      padding: 0;
+      .div_cls_hero_3 {
+        margin-top: 34px;
+        .img_cls_hero_3 {
+          height: var(--auto);
+        }
+      }
+    }
+    .div_cls_hero_2 {
+      padding-top: 0;
+      p {
+        padding: 0;
+      }
+      h2 {
+        padding-right: 2px;
+        padding-bottom: 8px;
+      }
+    }
+
+    .slot1_reference {
+      padding-bottom: 20px;
+    }
+  }
+
+  .sec_cls_heroSlot {
+    display: display(d-none);
+  }
+
+  #sec_id_isi {
+    .div_cls_isi {
+      padding: 0px;
+      #div_id_isi_2 {
+        right: -20px;
+      }
+    }
+    .div_cls_isi_3 {
+      display: display(d-block);
+      padding-top: 15px;
+    }
+  }
+  .sec_cls_footer {
+    > div {
+      display: display(d-block);
+      text-align: align(a-center);
+    }
+    img.img_cls_footer {
+      margin-left: 0px;
+      padding-top: 15px;
+    }
+  }
+  .sec_cls_footerBottom  {
+  .div_cls_footer_2 {
+    display: display(d-block);
+    text-align: align(a-center);
+    .div_cls_footer_5 {
+      text-align: align(a-center);
+      padding-top: 10px;
+    }
+  }
+  .p_cls_footer_5 {
+    padding-bottom: 10px;
+  }
+}
+  .entry_experience,
+  .EE_rightContentLeftImg,
+  .div_cls_slot_5 .div_cls_rightContentLeftImg {
+    display: var(--block);
+  }
+  .s2_left_text_right_image {
+    display: var(--block);
+  }
+
+  .EE_video video-js {
+    width: 100%;
+    height: 250px;
+    margin: 0 var(--auto);
+  }
+  .div_cls_videoExpand_3 #p_id_videoExpand2_4,
+  .div_cls_videoExpand_3 #p_id_videoExpand2_5,
+  .div_cls_videoExpand_3 #p_id_videoExpand2_6,
+  .div_cls_videoExpand_3 #p_id_videoExpand5,
+  .div_cls_videoExpand_3 #p_id_videoExpand6,
+  .div_cls_videoExpand_3 #p_id_videoExpand_4,
+  .div_cls_videoExpand_3 #p_id_videoExpand_5,
+  .div_cls_videoExpand_3 #p_id_videoExpand_6 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .div_cls_videoExpand_3 div#div_id_videoExpand_6,
+  .faculty_description h2 {
+    padding-right: 0;
+  }
+  .div_cls_videoExpand_3 {
+    display: var(--block);
+    padding: 0 5px 23px 0;
+    h3 {
+      padding-top: 20px;
+      font-size: 17px;
+      padding-bottom: 26px;
+    }
+    span,
+    h2 {
+      font-size: 18px;
+      line-height: 24px;
+    }
+    h2 {
+      padding-bottom: 11px;
+    }
+    div > div,
+    p,
+    #p_id_videoExpand2_3 {
+      font-size: 10px;
+      line-height: 14px;
+      padding-top: 0px;
+    }
+    .p_cls_videoExpand {
+      font-size: 12px;
+      line-height: 20px;
+    }
+    #div_id_videoExpand2_8 {
+      padding-left: 17px;
+      h2 {
+        font-size: 20px;
+        line-height: 24px;
+        padding-right: 0;
+        padding-bottom: 11px;
+      }
+    }
+  }
+  .sec_cls_header .div_cls_header {
+    display: flex;
+    flex-direction: column;
+}
+.p_cls_header {
+  order: 2;
+}
+.mobile-dnone {
+  display: none;
+}
+.d-none {
+  display: block !important;
+}
+.header_logo {
+     width: 111px !important;
+}
+#div_id_contentBox_3 {
+  background-image: unset;
+  padding-top: 30px;
+}
+.entry_experience {
+  h3 {
+    font-size: 16px;
+  }
+  h2 {
+    font-size: 23px;
+    line-height: 30px;
+    padding-top: 5px;
+  }
+}
+.down-arrow {
+  text-align: center;
+  padding: 42px 0 20px 0;
+  img {
+    width: 45px;
+    height: auto;
+    box-shadow: unset;
+  }
+}
+.div_cls_videoExpand_3 {
+   .faculty_name {
+      font-size: 18px;  
+      line-height: 22px;
+   }
+   .faculty_designation {
+    font-size: 16px;
+   }
+}
+#div_id_videoExpand_3 {
+  padding-bottom: 15px;
+}
+.bc-player-default_default {
+  width: 100%;
+  height: 200px;
+}
+.div_cls_videoExpand_3 .faculty-split {
+  grid-template-columns: 6fr 11fr;
+}
+.faculty_2 .faculty-details {
+  padding-top: 40px;
+}
+.faculty_3 .faculty-details {
+  padding-top: 50px;
+}
+.faculty_description h2 {
+  padding-top: 33px;
+}
+img#img_id_videoExpand {
+  padding-top: 45px;
+}
+.video-js .vjs-big-play-button .vjs-icon-placeholder:before {
+  top: -22px !important;
+}
+.sec_cls_header_2 #div_id_contentBox_2 {
+  display: block;
+  text-align: center;
+}
+.header_indication {
+  padding-top: 8px;
+  text-align: left;
+}
+.div_id_slotMain { 
+  padding-bottom: 40px !important;
+}
+.p_cls_footer_2 {
+  padding-top: 16px;
+}
+.pi-link {
+  padding-bottom: 27px !important;
+}
+}
+/* End Mobile styles */
+
+/* Start 768 to 1024 styles */
+@include breakpoint(md) {
+  #sec_id_isi .div_cls_isi #div_id_isi_2 {
+    right: 0.2rem;
+  }
+  .sec_cls_header_2 .div_cls_contentBox {
+    grid-template-columns: 2fr 6fr;
+  }
+  #sec_id_slotMain {
+    background: color(light-100);
+    padding-top: 18px;
+  }
+  .div_cls_slot_1 {
+    margin: 0;
+  }
+  .hero_active .div_cls_heroExpand .div_cls_video_bg {
+    box-shadow: 0px 8px 6px -6px color(dark-400);
+  }
+  .faculty_description h2 {
+    padding-right: 0;
+  }
+  .div_cls_slot_1 {
+    background-position: 15px -66px;
+    background-size: 52% 66%;
+    .div_cls_hero {
+      padding-top: 30px;
+    }
+    .entry_experience {
+      padding: 0 15px;
+    }
+    .div_cls_hero_2 {
+      h2 {
+        padding-right: 25px;
+        font-size: 28px;
+        line-height: 34px;
+      }
+    }
+  }
+  .div_cls_hero_3 img {
+    height: var(--auto);
+  }
+  .sec_cls_slot_1 .slot1_reference {
+    padding-bottom: 20px;
+  }
+  .sec_cls_heroSlot {
+    display: display(d-none);
+  }
+  .div_cls_kolContent_2 {
+display: display(d-flex);
+    h3 {
+      font-size: 22px;
+      line-height: 28px;
+      padding-bottom: 10px;
+    }
+  }
+  .div_cls_kolContent_5 {
+    position: position(p-absolute);
+    bottom: 0px;
+  }
+  #sec_id_isi .div_cls_isi {
+    padding: 0 10px;
+  }
+#div_id_contentBox_3 {
+  padding-top: 70px;
+}
+.faculty_3 .faculty_img3 {
+  padding-top: 45px !important;
+}
+.faculty_img1 {
+  padding-top: 80px !important;
+}
+.faculty_2 .faculty_img2 {
+  padding-top: 28px !important;
+}
+.div_cls_heroExpand, .div_cls_contentBox.hero_EE {
+  width: 100%;
+}
+}
+/* End 768 to 1024 styles */
+
+/* Start 1024 to 1300 styles */
+@include breakpoint(md-lg) {
+  .slot1_reference {
+    padding-bottom: 35px;
+  }
+  .div_cls_hero_2 h2 {
+    padding-right: 25px;
+  }
+}
+
+/* above 768 styles */
+@include breakpoint(desktop) {
+  .div_cls_videoExpand_2 {
+    background: color(slot1_text_color);
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding-top: 32px;
+    video-js {
+      width: 87%;
+      height: 500px;
+      margin: 0 var(--auto);
+    }
+  }
+  .div_cls_hero_3 img {
+    height:  var(--auto);
+  }
+  .desktop-video {
+    display: grid;
+  }
+  .div_cls_slotMain.active_1 {
+    .div_cls_slot_3 {
+    .img_cls_video2_3 {
+      display: display(d-block);
+    }
+    .img_cls_video2 {
+      display: display(d-none);
+    }
+  }
+  }
+}
+
+@media screen and (max-width:1024px) {
+html.isi-data , body.isi-data  {
+  overflow: hidden;
+  height: 100%; 
+}
+// .sec_cls_isiContent .sec_cls_footer, .sec_cls_isiContent .sec_cls_footerBottom{
+//   display: none;
+// }
+}
+
+@media screen and (min-width:1024px) and (max-width:1366px) {
+  .div_cls_heroExpand, .div_cls_contentBox.hero_EE {
+    width: 100%;
+  }
+}
+@media screen and (min-width: 768px) {
+  #btn_id_video3 {
+    width: 13% !important;
+  }
+  .div_cls_slotMain.active_1 {
+    #btn_id_video3 {
+      width: 10% !important;
+  }
+  }
+  .div_cls_slotMain.active_2 {
+    #btn_id_video2 {
+      width: 10% !important;
+  }
+  }
+  }

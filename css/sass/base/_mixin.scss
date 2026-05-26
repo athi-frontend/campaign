@@ -1,0 +1,70 @@
+/* Breakpoint sizes */ 
+$screen-xs-max: 767px;
+$screen-sm-min: 768px;
+$screen-max1024: 1024px;
+$screen-md-min: 992px;
+$desktop-md: 1200px;
+$desktop-lg:1300px;
+$desktop-xl:1400px;
+
+/* Ipad Breakpoint sizes */ 
+$screen-ipad: 810px;
+$screen-ipad2: 1080px;
+$screen-ipad3: 1366px;
+
+@mixin breakpoint($media) {
+    @if $media==mobile {
+        @media only screen and (max-width: $screen-xs-max) {
+            @content;
+        }
+    } 
+
+    @else if $media==desktop {
+        @media only screen and (min-width: $screen-sm-min) {
+            @content;
+        }
+    }
+
+    @else if $media==lg {
+        @media only screen and (min-width: $desktop-md) {
+            @content;
+        }
+    }
+    @else if $media==md {
+        @media only screen and (min-width: $screen-sm-min) and (max-width: $screen-max1024) {
+            @content;
+        }
+    }
+
+    @else if $media==sm-md {
+        @media only screen and (min-width: $screen-sm-min) and (max-width: $screen-md-min) {
+            @content;
+        }
+    }
+    @else if $media==md-lg {
+        @media only screen and (min-width: $screen-max1024) and (max-width: $desktop-lg) {
+            @content;
+        }
+    }
+    @else if $media==ipad {
+        @media only screen and (device-width: $screen-ipad) and (device-height: $screen-ipad2) {
+            @content;
+        }
+    }
+    @else if $media==ipad2 {
+        @media only screen and (device-width: $screen-max1024) and (device-height: $screen-ipad3) {
+            @content;
+        }
+    }
+}
+
+@mixin desktop-md {
+    @media (min-width: #{$desktop-md}){
+        @content;
+    }
+}
+@mixin desktop-lg {
+    @media (min-width: #{$desktop-lg}){
+        @content;
+    }
+}

@@ -1,0 +1,69 @@
+/* Start header styles */
+.mobile-thumbnail, .mobile-thumbnail2, .fullwidth_thumb, .fullwidth_thumb2 {
+  display: none;
+}
+.desktop-thumbnail {
+  display: block;
+}
+.div_cls_slotMain.active_1 {
+  .desktop-thumbnail {
+    display: none;
+  }
+  .fullwidth_thumb2 {
+    display: block !important;
+  }
+  .div_cls_heroExpand.video1_expand {
+    display: block !important;
+}
+}
+.div_cls_slotMain.active_2 {
+  .desktop-thumbnail {
+    display: none;
+  }
+  .fullwidth_thumb{
+    display: block !important;
+  }
+  .div_cls_heroExpand.video2_expand {
+    display: block !important;
+}
+}
+
+@include breakpoint(mobile) {
+  .mobile-thumbnail, .mobile-thumbnail2 {
+    display: block !important;
+    width: 100%;
+  }
+  .desktop-thumbnail {
+    display: none;
+  }
+  .video_thumbnail_1, .video_thumbnail_2 {
+    width: 100%;
+}
+.div_cls_slotMain.active_2 {
+  .fullwidth_thumb{
+    display: none !important;
+  }
+  .div_cls_contentBox.hero_EE {
+    width: 100%;
+}
+.mobile-thumbnail2 {
+  display: none !important;
+}
+}
+
+.div_cls_slotMain.active_1 {
+  .fullwidth_thumb2 {
+    display: none !important;
+  }
+  .mobile-thumbnail {
+    display: none !important;
+  }
+  .div_cls_contentBox.hero_EE {
+    width: 100%;
+}
+}
+#div_id_slotMain {
+  padding-bottom: 40px !important;
+}
+}
+

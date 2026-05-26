@@ -1,0 +1,134 @@
+$space:(
+    s-0:0px,
+    s-5:5px,
+    s-10:10px,
+    s-15:15px,
+    s-20:20px,
+    s-25:25px,
+    s-30:30px,
+    s-35:35px,
+    s-40:40px,
+    s-45:45px,
+    s-50:50px,
+);
+@function space($space-name){
+    @return map-get($space , $space-name)
+};
+
+$gap: (
+  g-0: 0rem,
+  g-1: 5px,
+  g-2: 10px,
+  g-3: 15px,
+  g-4: 20px,
+  g-5: 25px,
+);
+@function gap($gaps){
+    @return map-get($gap , $gaps)
+};
+
+$fonts:(
+    bodyFont: 16px,
+    f-h1: 72px,
+    f-h2-5: 47.5px,
+    f-h2: 48px,
+    f-h3: 30px,
+    f-h4: 24px,
+    footnote: 14px
+);
+@function fonts($font-size){
+    @return map-get($fonts, $font-size)
+};
+
+$display:(
+    d-block:block,
+    d-table:table,
+    d-grid:grid,
+    d-flex:flex,
+    d-inline:inline,
+    d-inline-block:inline-block,
+    d-table-cell:table-cell,
+    d-none:none,
+);
+@function display($display-name){
+    @return map-get($display , $display-name)
+};
+
+$width:(
+    w-25:25%,
+    w-50:50%,
+    w-75:75%,
+    w-100:100%
+);
+@function width($color-name){
+    @return map-get($width , $color-name)
+};
+
+$fw:(
+    fw-b:bold,
+    fw-n:normal,
+);
+@function fw($fw-name){
+    @return map-get($fw , $fw-name)
+};
+
+$position:(
+    p-static:static,
+    p-relative:relative,
+    p-sticky:sticky,
+    p-fixed:fixed,
+    p-absolute:absolute,
+);
+@function position($position-name){
+    @return map-get($position , $position-name)
+};
+
+$lineheight:(
+    lh22: 22px,
+    lh74: 74px,
+    lh50: 50px,
+    lh32: 32px,
+    lh26: 26px,
+    lh20: 20px,
+    lh18: 18px,
+    lh14: 14px
+);
+@function lineheight($line-height){
+    @return map-get($lineheight , $line-height)
+};
+
+$align:(
+    v-top:static,
+    v-middle:relative,
+    v-bottom:bottom,
+    a-left:left,
+    a-right:right,
+    a-center:center,
+    a-start:start,
+    a-end:end,
+    f-start:flex-start,
+    f-end:flex-end,
+    f-space-between:space-between,
+    f-space-around:space-around,
+    f-space-evenly:space-evenly,
+    fd-row:row,
+    fd-row-reverse:row-reverse,
+    fd-column :column,
+    fd-column-reverse :column-reverse,
+    f-nowrap:nowrap, 
+    f-wrap:wrap, 
+    f-wrap-reverse:wrap-reverse, 
+    a-auto :auto,
+    a-stretch :stretch,
+    a-baseline :baseline ,
+);
+@function align($align-name){
+    @return map-get($align , $align-name)
+};
+@mixin clearfix {
+    &::after {
+      display: block;
+      clear: both;
+      content: "";
+    }
+}

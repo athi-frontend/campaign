@@ -1,0 +1,74 @@
+.span_cls_close_slot_1{
+  position:  var(--absolute);
+  right: 0;
+  top: 0;
+  position:  var(--absolute);
+    right: -10px;
+    top: -10px;
+    z-index: 1;
+    cursor:  var(--pointer);
+    border: 1px  var(--solid) color(secondary-color);
+    padding: 7px 8px 5px 8px;
+    border-radius: 22px;
+    background: #fff;
+    color: color(secondary-color);
+}
+
+.faculty_description{
+  
+  & .p_cls_videoExpand{
+    b, .font_24{
+      font-family: "OpenSans_Bold";
+      font-size: 24px;
+    }
+  }
+}
+.p_cls_videoExpand_3, .div_cls_videoExpand_7{
+  font-size: 16px;
+}
+.p_cls_videoExpand_4, .p_cls_videoExpand_5, .p_cls_videoExpand_6, .div_cls_videoExpand_7 p, .p_cls_videoExpand{
+  font-size: 14px;
+}
+.font_24{
+  font-size: 24px;
+}
+.p_cls_videoExpand.font_24{
+  font-family: "OpenSans_Bold";
+}
+#p_id_videoExpand2_2, #p_id_videoExpand2_7, #p_id_videoExpand2_1 {
+  padding-top: 20px;
+}
+#img_id_videoExpand3{
+  padding-top: 58px;
+}
+#div_id_videoExpand2_15 {
+  padding-left: 30px;
+}
+#div_id_videoExpand2_8 {
+  padding-left: 35px;
+}
+
+#img_id_videoExpand3 {
+  padding-top: 30px;
+}
+#p_id_videoExpand_3 {
+  padding-bottom: 16px;
+}
+
+section#sec_id_slotMain {
+  padding-top: 20px;
+}
+
+#btn_cls_expand_slot, #btn_id_video2, #btn_id_video3 {
+  position:  var(--absolute);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  cursor:  var(--pointer);
+  text-align:  var(--center);
+  border-radius: 50%;
+  height: 27%;
+  width: 30%;
+  opacity: 0%;
+}

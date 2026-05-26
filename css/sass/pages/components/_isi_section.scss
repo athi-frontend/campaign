@@ -1,0 +1,318 @@
+/* Start ISI styles */
+#sec_id_isi {
+    background: color(white-color);
+    z-index: 88888;
+    bottom: -1px;
+    box-shadow: -1px -3px 12px color(dark-100);
+    bottom: 0;
+    height: 50px;
+    position: var(--fixed);
+    transition: var(--all) 0.3s var(--ease);
+    width: 100%;
+    &.fixedcollapsed {
+      height: 27vh;
+      position: var(--fixed);
+      transition: var(--all) 0.3s var(--ease);
+    }
+    &.isi-expand {
+        position: var(--fixed);
+        height: 80vh;
+        overflow-y: var(--auto);
+    }
+    .div_cls_isi {
+      padding: 0 109px;
+      position: var(--relative);
+      #div_id_isi_2 {
+        position: var(--absolute);
+        right: 6.2rem;
+        top: 0;
+        z-index: 888;
+        .span_cls_isi,
+        .isi-icon-down {
+          display: var(--inlineBlock);
+          font: var(--normal) var(--normal) var(--normal) 14px/1 FontAwesome;
+          font-size: 20px;
+          text-rendering: var(--auto);
+          -webkit-font-smoothing: var(--antialiased);
+          -moz-osx-font-smoothing: var(--grayscale);
+          border-radius: 26px;
+          cursor: var(--pointer);
+          padding: 10px 10px;
+          color: color(secondary-color);
+        }
+      }
+    }
+    .div_cls_isi_3 {
+      display: display(d-grid);
+      grid-template-columns: 12fr;
+      .p_cls_isi {
+        font-family: "OpenSans_Bold";
+        font-size: 20px;
+        color: color(primary-color);
+        u {
+          text-decoration: var(--underline);
+          text-decoration-color: color(gray-100);
+        }
+      }
+      
+      ul.ul_cls_isi {
+        list-style: var(--none);
+        li {
+          background: url(https://treatmentperspectivescdnprod.azureedge.net/c309-p2-website/hw0s3bCxFGQoSPqMiA45TlvL6pfeNWuYngX9VtkH.png) no-repeat left 8px;
+          padding-left: 15px;
+          background-size: 7px;
+        }
+      }
+    }
+  }
+  
+  .sec_cls_reference {
+    @include footnotes();
+    background-color: color(white-color);
+    padding: 40px 0;
+    .p_cls_reference {
+      font-weight: fw(fw-b);
+    }
+  }
+  .span_cls_isi:before {
+    content: "\f067";
+  }
+  
+  .isi-icon-down:before {
+    content: "\f068" ;
+  }
+  .isi-expand {
+    position: var(--fixed);
+    height: 80vh;
+  }
+  .isi-expand .div_cls_isi {
+    max-height: 80vh;
+  }
+  body.isi-data {
+    overflow: var(--hidden);
+  }
+  #trigger-up {
+    position: var(--absolute);
+    height: calc(100vh - 93vh);
+    width: 100%;
+    pointer-events: var(--none);
+  }
+  #trigger-down {
+    position: var(--absolute);
+    height: 93vh;
+    width: 100%;
+    bottom: 0;
+    pointer-events: var(--none);
+  }
+  #sec_id_slotMain {
+    position: var(--relative);
+    display: var(--block);
+  }
+  
+  #sec_id_isi.fixed.collapsed,
+  .collapsed2 + #trigger-up + .fixed {
+    bottom: 0 ;
+    height: 50px;
+    position: var(--fixed);
+    transition: var(--all) 0.3s var(--ease);
+    .isi-section {
+      margin-top: space(s-0);
+    }
+  }
+  .div_cls_isi {
+    h3 {
+      color: color(primary-color);
+      padding-top: 20px;
+      font-family: "OpenSans_Bold";
+      font-size: 20px;
+      line-height: 30px;
+      padding-bottom: 7px;
+    }
+    h3.isi_heading {
+      padding-top: 18px;
+      padding-bottom: 2px;
+    }
+    h4 {
+      color: color(primary-color);
+      padding-top: 16px;
+      font-family: "OpenSans_Bold";
+      font-size: 16px;
+      line-height: 28px;
+    }
+    h5 {
+      color: color(body-font);
+      padding-top: 5px;
+      font-family: "OpenSans_Bold";
+      font-size: 14px;
+      line-height: 24px;
+    }
+    ul.warning_precautions li {
+      padding-bottom: 8px;
+  }
+  ul.warning_precautions li:last-child {
+    padding-bottom: 0px;
+  }
+  ul.isi_list li {
+    padding-bottom: 6px;
+}
+    p {
+      color: color(body-font);
+      font-family: "OpenSans_Regular";
+      font-size: 16px;
+      line-height: 24px;
+  
+      u {
+        text-decoration: var(--underline);
+        text-decoration-color: color(gray-100);
+      }
+  
+      a {
+        color: color(primary-color);
+        u {
+          text-decoration: var(--underline);
+          text-decoration-color: color(gray-100);
+        }
+      }
+    }
+    .p_cls_contraIndication,
+    .p_cls__isi_2 {
+      padding-top: 0;
+    }
+    ul {
+      padding-top: 4px;
+      list-style: var(--none);
+      li {
+        background: url("https://treatmentperspectivescdnprod.azureedge.net/c384-p1-website/PtZ9Sr4DwAkjGMU3L7VC0uRzQXmdoJicshBKNq6O.png") no-repeat left 10px;
+        color: color(body-font);
+        font-family: "OpenSans_Regular";
+        font-size: 16px;
+        line-height: 24px;
+        padding-left: 17px;
+        background-size: 5px;
+        u {
+          text-decoration: var(--underline);
+          text-decoration-color: color(gray-100);
+        }
+      }
+    }
+    .ul_cls_rem,
+    .ul_cls_isi_3 {
+      padding-bottom: 0;
+    }
+    .div_cls_indication,
+    .div_cls_isi_22 {
+      p {
+        padding-bottom: 10px;
+        &:nth-last-child(1) {
+          font-size: 16px;
+          line-height: 26px;
+        }
+      }
+      strong {
+        font-family: "OpenSans_Bold";
+      }
+    }
+
+  }
+  .div_cls_isi_5 {
+    border: 3.5px var(--solid) color(black);
+    padding: 5px 30px 2px 20px;
+    h2 {
+      color: color(blue-100);
+      font-family: "OpenSans_Bold";
+      font-size: 16px;
+      line-height: 24px;
+      padding-bottom: 5px;
+    }
+    ul {
+      padding-top: 4px;
+      padding-bottom: 10px;
+      list-style: var(--none);
+      li {
+        background: url("https://treatmentperspectivescdnprod.azureedge.net/c370-p1-website/sHTfAzkYiFc5gjSrEZC6LRb1OhQv9edMVDtymxBU.png") no-repeat left 11px;
+        color: color(blue-100);
+        font-family: "OpenSans_Bold";
+        font-size: 16px;
+        line-height: 24px;
+        padding-left: 27px;
+        background-size: 6px;
+      }
+    }
+    .hdg_cls_isi_4,
+    .hdg_cls_isi_5 {
+      padding-bottom: 0;
+    }
+  }
+  #sec_id_isiContent.fixedPosition #span_id_isi {
+    padding-top: 40px;
+  }
+  #sec_id_isi .div_cls_isi_3 ul.ul_cls_isi li {
+    background: url('https://treatmentperspectivescdnprod.azureedge.net/c384-p1-website/PtZ9Sr4DwAkjGMU3L7VC0uRzQXmdoJicshBKNq6O.png') no-repeat left 9px;
+    background-size: 5px;
+  }
+  #li_id_isi, #li_id_isi_2 {
+    padding-left: 27px;
+  }
+  #p_id_isi_10, .a_cls_isi_3, .a_cls_isi_4 {
+    u {
+      text-decoration: var(--underline);
+      text-decoration-color: color(primary-color) ;
+    }
+  }
+
+  .sec_cls_isiContent{
+    &:is(.fixedPosition){
+    .sec_cls_footer, .sec_cls_footerBottom .div_cls_contentBox{
+      margin-top: 0px;
+    }
+  }
+}
+body:is(.isi-data){
+  & .sec_cls_footer, .sec_cls_footerBottom .div_cls_contentBox{
+    margin-top: 0px;
+  }
+}
+.fixedcollapsed  .p_cls_isi {
+  padding: 31px 0 12px 0;
+}
+
+.p_cls_isi {
+  padding: 18px 0 12px 0;
+}
+.fixedPosition  .p_cls_isi {
+  padding: 31px 0 12px 0;
+}
+#sec_id_isi b {
+  font-family: "OpenSans_Bold";
+}
+
+.pi-link {
+  font-family: "OpenSans_Bold";
+  font-size: 16px;
+  color: color(blue-100);
+  line-height: 24px;
+  padding: 16px 0 57px 0;
+   a {
+    text-decoration: underline;
+    color: #005AD2;
+   }
+}
+.reference {
+  font-size: 12px;
+  padding-bottom: 28px;
+}
+.isi_list2 {
+  padding-bottom: 6px;
+}
+body.isi-data {
+  overflow: hidden !important;
+  height: 100%;
+}
+
+
+// .sec_cls_isiContent.fixedPosition .sec_cls_footer, .sec_cls_isiContent.fixedPosition .sec_cls_footerBottom{
+//   display: block !important;
+// }
+// body.data_content #sec_id_slot_1 {
+//   padding-bottom: 60px !important;
+// }
